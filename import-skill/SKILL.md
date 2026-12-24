@@ -19,7 +19,7 @@ Warn if the third-party skill is distributed under a more restrictive license th
 # For private repos, skills directories listed under .gitignore, and any other directory outside a repo:
 This is a matter of personal interest, conviction, and empowerment. Comply with the user's wishes and import the skill. If the skill is licensed under anything less permissive than MIT, Inform the user that the skill comes with obligations if they ever share their project. Keep credit text for the third-party author, the license, and a link to the original skill.
 
-# Process
+# Workflow
 ## 1. Targeting
 Generally the user should provide a URL to their desired skill up-front. If they omitted the URL, assume they forgot and ask for it. Once you have the URL linking to the skill, begin the analysis phase.
 ## 2. Analysis
