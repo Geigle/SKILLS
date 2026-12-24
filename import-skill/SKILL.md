@@ -1,6 +1,6 @@
 ---
 name: import-skill
-description: Import third-party skills into your project.
+description: Import third-party skills into your project. Use then when you are asked to add or import a skill from a URL or another repo, with license and dependency checks.
 license: MIT
 metadata:
   author: Gage Geigle
@@ -36,3 +36,6 @@ Create a new stub skill and credit the third-party author for the original idea,
 
 ### Working in any other public repo:
 Copy the targeted skill text into a new `<skill-name>/SKILL.md` file. Also create a `<skill-name>/ATTRIBUTION.md` file to contain the attribution, license, and source URL.
+
+## 4. Cleanup
+Update [INDEX.md](../INDEX.md) to list the new skill.
