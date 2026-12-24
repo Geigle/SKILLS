@@ -1,6 +1,6 @@
 ---
 name: import-skill
-description: Import third-party skills into your project. Use then when you are asked to add or import a skill from a URL or another repo, with license and dependency checks.
+description: Import third-party skills into your project. Use this when you are asked to add or import a skill from a URL or another repo, with license and dependency checks.
 license: MIT
 metadata:
   author: Gage Geigle
