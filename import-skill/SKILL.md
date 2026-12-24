@@ -17,7 +17,7 @@ Import third-party skills into this project.
 Generally the user should provide a URL to their desired skill up-front. If they omitted the URL, assume they forgot and ask for it. Once you have the URL linking to the skill, begin the analysis phase.
 
 ## 2. Analysis
-Some skills depend upon other skills, so check for links and verify whether those links contain dependencies for the target skill. Assemble a list of the minimum set of dependencies required to support the targeted skill and confirm with the user if they wish to continue importing the targeted skill, along with its dependencies. Skip confirmation if there are no dependencies.
+Some skills depend upon other skills, so check for links and verify whether those links contain dependencies for the target skill. Assemble a list of the minimum set of dependencies required to support the targeted skill and confirm with the user if they wish to continue importing the targeted skill, along with its dependencies. Skip confirmation if there are no dependencies. Also watch out for `references/`, `scripts/`, or `assets/` folders; those will need to be included.
 
 ### Working in Geigle/SKILLS repo:
 Warn if the third-party skill is distributed under a more restrictive license than MIT. Create a new stub skill and credit the third-party author for the original idea, but the new skill must be created from scratch, rather than directly imported. Follow phase 3 accordingly.
