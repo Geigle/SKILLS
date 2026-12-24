@@ -7,3 +7,4 @@ This is an index of skill files for quick reference with brief context hints.
 3. [AGENTS.md](./AGENTS.md): AI agent instructions concerning the contents of this repo.
 4. [INDEX.md](./INDEX.md): This index file. Listed for completeness only.
 5. [NEVER.md](./NEVER.md): Hard rules that should never be violated.
+6. [LAYOUT.md](./LAYOUT.md): Organization standard for skills in this repo, for use with common harnesses.
